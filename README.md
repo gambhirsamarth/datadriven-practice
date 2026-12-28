@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gambhirsamarth), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Hard | 2026-12-27 |
+| [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Easy | 2026-12-27 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-16 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-16 |
 
